@@ -23,7 +23,7 @@ OPTIONS are one or more of the following entropy measures and/or other options. 
 * `-B,--k-block-global` Global _k_-block entropy
 * `-b,--k-block <SIZE>` _k_-block entropy
 * `-K,--kl <DIMENSION>` Kozachenko-Leonenko (nearest neighbor) entropy
-* `-k,--knn <K, DIMENSION>` Entropy based on the _k_th nearest neighbor`
+* `-k,--knn <K, DIMENSION>` Entropy based on the _k_ th nearest neighbor`
 * `-z,--lempel-ziv` Lempel-Ziv entropy rate
 * `-d,--block-diff <CONST>` _k_-block entropy rate using difference-based estimate and cutoff constraint from 1-5
 * `-r,--block-ratio <CONST>` _k_-block entropy rate using ratio-based estimate and cutoff constraint from 1-5
